@@ -211,5 +211,6 @@ a.card:hover { border-color: var(--cyan); color: var(--white); }
 .footer-cols h2 { font-family: var(--font-body); font-size: 13px; color: var(--muted); font-weight: 600; letter-spacing: .06em; }
 .footer-cols a { color: var(--mist); }
 .footer-cols a:hover { color: var(--white); }
+.footer-cols span { color: var(--mist); }
 .footer-bottom { margin-top: 48px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
 .footer-bottom a { color: var(--muted); }

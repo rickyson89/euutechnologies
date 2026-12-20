@@ -25,7 +25,7 @@ It's a plain static site made of HTML, CSS and a little JavaScript, with no buil
 
 ## Forms
 
-For now, the venue and investor forms open the visitor's email app with a message to business@euutechnologies.com. To collect submissions directly instead, connect a form service or a serverless function in `assets/js/site.js`.
+For now, the forms open the visitor's email app with the details filled in. Venue requests go to business@euutechnologies.com and investor requests go to investors@euutechnologies.com. To collect submissions directly instead, connect a form service or a serverless function in `assets/js/site.js`.
 
 ## Team photos
 
